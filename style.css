@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "inter", sans-serif;
+}
+
+:root {
+    --bg-color: #000;
+    --text-gray: rgba(255, 255, 255, 0.7);
+    --text-color-white: #fff;
+    --text-color-blue: #0071e3;
+    --btn-color-gray: #1E1E1E;
+}
+
+body {
+    background-color: var(--bg-color);
+    background-image: url("./img/elipse.svg");
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    width: 1136px;
+    align-items: center;
+    justify-content: space-between;
+
+    & .principal {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        color: var(--text-color-white);
+
+        & .btns {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+
+            & a {
+                font-size: 24px;
+                color: var(--text-color-white);
+                font-weight: bold;
+                padding: 10px 55px;
+                border-radius: 10px;
+                background-color: var(--btn-color-gray);
+            }
+
+            & a:first-child {
+                background-color: var(--text-color-blue);
+            }
+
+
+        }
+
+        & .content {
+
+            & h1 {
+                font-size: 80px;
+                margin-bottom: 30px;
+                font-weight: 500;
+
+            }
+
+            & p {
+                color: var(--text-gray);
+            }
+        }
+    }
+
+    & .card {
+        width: 390px;
+        height: 373px;
+        background-image: url("./img/robo.png");
+        display: flex;
+        align-items: flex-end;
+
+
+        & .info {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            padding: 17px 20px;
+            align-items: center;
+            background-color: rgba(43,43,43, 30%);
+            backdrop-filter: blur(24.37px);
+            border-radius: 0px 0px 15px 15px;
+
+            & .content {
+                color: #fff;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                font-size: 10px;
+            }
+
+            & a{
+                background: rgba(0,0,0, 40px);
+                padding: 12px 40px;
+                border-radius: 100px;
+                color: #fff;
+                font-size: 12px;
+                font-weight: 700;
+            }
+
+        }
+    }
+
+}
